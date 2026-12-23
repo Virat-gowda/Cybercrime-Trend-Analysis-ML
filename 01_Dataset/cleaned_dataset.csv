@@ -1,0 +1,191 @@
+City,Personal Revenge,Anger,Fraud,Extortion,Causing Disrepute,Prank,Sexual Exploitation,Disrupt Public Service,Sale purchase illegal drugs,Developing own business,Spreading Piracy,Psycho or Pervert,Steal Information,Abetment to Suicide,Others,Total,Period,Segment,Is_Aggregate,Entity_Clean,Entity_Type,Motive_Sum,Unlisted_Motive_Gap
+Agra,5,0,19,0,0,0,0,0,0,0,0,0,0,0,46,70,0,City,False,Agra,City,70,0
+Allahabad,0,0,222,11,8,0,0,0,0,0,0,0,0,0,0,241,0,City,False,Allahabad,City,241,0
+Amritsar,2,0,5,0,0,0,2,0,0,0,0,0,0,0,0,9,0,City,False,Amritsar,City,9,0
+Asansol,6,1,3,0,0,0,0,0,0,0,0,0,0,0,11,21,0,City,False,Asansol,City,21,0
+Aurangabad,5,2,51,0,0,0,21,0,0,0,0,0,0,0,0,82,0,City,False,Aurangabad,City,79,3
+Bhopal,0,0,4,7,2,0,1,1,0,0,0,0,0,0,0,16,0,City,False,Bhopal,City,15,1
+Chandigarh City,0,0,19,3,0,7,0,0,0,0,0,0,0,0,1,30,0,City,False,Chandigarh City,City,30,0
+Dhanbad,2,0,29,0,0,0,0,0,0,0,0,0,0,0,0,31,0,City,False,Dhanbad,City,31,0
+Durg-Bhilainagar,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,10,0,City,False,Durg-Bhilainagar,City,10,0
+Faridabad,0,0,9,0,0,0,0,0,0,0,0,0,0,0,8,17,0,City,False,Faridabad,City,17,0
+Gwalior,0,2,24,1,9,0,0,0,0,0,0,0,0,0,0,41,0,City,False,Gwalior,City,36,5
+Jabalpur,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,City,False,Jabalpur,City,0,0
+Jamshedpur,0,0,47,0,0,0,0,0,0,0,0,0,0,0,0,47,0,City,False,Jamshedpur,City,47,0
+Jodhpur,0,0,59,0,4,0,6,0,0,0,0,0,0,0,42,111,0,City,False,Jodhpur,City,111,0
+Kannur,3,1,1,0,0,0,1,0,0,0,0,0,0,0,1,10,0,City,False,Kannur,City,7,3
+Kollam,0,0,7,0,0,0,5,0,0,0,0,0,0,0,0,12,0,City,False,Kollam,City,12,0
+Kota,0,3,6,5,5,3,3,0,0,0,0,0,0,0,0,26,0,City,False,Kota,City,25,1
+Ludhiana,0,0,6,4,0,0,13,0,0,0,0,0,0,0,0,24,0,City,False,Ludhiana,City,23,1
+Madurai,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,City,False,Madurai,City,0,0
+Malappuram,2,1,2,1,0,0,0,0,0,0,0,0,0,0,0,7,0,City,False,Malappuram,City,6,1
+Meerut,0,0,0,0,53,0,0,0,0,0,0,0,0,0,11,64,0,City,False,Meerut,City,64,0
+Nasik,0,0,21,0,8,0,12,0,0,0,0,0,0,0,0,41,0,City,False,Nasik,City,41,0
+Raipur,0,0,3,0,8,0,9,0,0,0,0,0,0,0,2,23,0,City,False,Raipur,City,22,1
+Rajkot,0,0,3,0,0,0,0,0,0,0,0,0,0,0,4,7,0,City,False,Rajkot,City,7,0
+Ranchi,0,0,175,0,0,0,0,0,0,0,0,0,0,0,0,175,0,City,False,Ranchi,City,175,0
+Srinagar,1,0,6,1,5,0,0,0,0,0,0,0,0,0,1,15,0,City,False,Srinagar,City,14,1
+Thiruvananthapuram,7,2,23,0,2,1,2,0,0,0,0,0,0,0,4,47,0,City,False,Thiruvananthapuram,City,41,6
+Thrissur,0,0,3,0,0,0,2,0,0,0,0,0,0,0,0,5,0,City,False,Thrissur,City,5,0
+Tiruchirapalli,1,0,0,0,0,0,0,0,0,0,0,0,0,0,4,6,0,City,False,Tiruchirapalli,City,5,1
+Vadodara,0,0,11,0,1,1,0,0,0,0,0,0,0,0,0,15,0,City,False,Vadodara,City,13,2
+Varanasi,12,14,111,5,17,31,31,5,0,0,8,0,0,0,49,287,0,City,False,Varanasi,City,283,4
+Vasai Virar,1,1,16,0,6,0,18,0,0,0,0,0,0,0,6,48,0,City,False,Vasai Virar,City,48,0
+Vijayawada,9,0,75,6,0,0,19,0,0,0,0,0,0,0,72,181,0,City,False,Vijayawada,City,181,0
+Vishakhapatnam,13,15,358,1,0,0,0,0,0,0,0,0,0,0,40,427,0,City,False,Vishakhapatnam,City,427,0
+Andhra Pradesh,24,5,537,65,0,0,61,1,0,0,1,0,0,0,217,931,1,Period 1,False,Andhra Pradesh,State,911,20
+Arunachal Pradesh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,Period 1,False,Arunachal Pradesh,State,1,0
+Assam,246,83,48,65,40,40,217,0,0,0,0,0,3,0,322,1120,1,Period 1,False,Assam,State,1064,56
+Bihar,12,5,397,3,0,0,16,0,0,0,0,0,0,0,0,433,1,Period 1,False,Bihar,State,433,0
+Chhattisgarh,8,3,47,4,29,18,16,0,0,0,0,0,0,0,42,171,1,Period 1,False,Chhattisgarh,State,167,4
+Goa,0,0,8,0,5,0,0,0,0,0,0,0,0,0,0,13,1,Period 1,False,Goa,State,13,0
+Gujarat,6,5,305,12,79,3,24,2,0,1,0,0,0,0,11,458,1,Period 1,False,Gujarat,State,448,10
+Haryana,7,6,43,4,9,2,36,1,2,7,4,0,1,0,382,504,1,Period 1,False,Haryana,State,504,0
+Himachal Pradesh,5,4,8,6,3,3,10,0,0,4,1,0,0,0,9,56,1,Period 1,False,Himachal Pradesh,State,53,3
+Jammu & Kashmir,0,1,15,10,0,3,7,10,0,0,0,0,0,0,14,63,1,Period 1,False,Jammu & Kashmir,State,60,3
+Jharkhand,31,11,460,17,0,6,14,23,5,36,2,2,1,0,84,720,1,Period 1,False,Jharkhand,State,692,28
+Karnataka,36,12,2764,28,94,1,55,2,0,8,2,2,1,0,126,3174,1,Period 1,False,Karnataka,State,3131,43
+Kerala,62,28,77,11,30,0,65,1,0,2,0,8,0,0,24,320,1,Period 1,False,Kerala,State,308,12
+Madhya Pradesh,2,26,155,6,135,4,33,1,0,0,8,0,0,0,101,490,1,Period 1,False,Madhya Pradesh,State,471,19
+Maharashtra,47,80,2171,23,97,16,462,2,0,13,2,4,1,0,619,3604,1,Period 1,False,Maharashtra,State,3537,67
+Manipur,0,2,35,0,0,0,10,0,0,0,5,0,1,0,21,74,1,Period 1,False,Manipur,State,74,0
+Meghalaya,9,1,15,1,0,0,4,0,0,1,0,0,0,0,6,39,1,Period 1,False,Meghalaya,State,37,2
+Mizoram,0,0,7,0,0,0,1,0,0,0,0,0,0,0,2,10,1,Period 1,False,Mizoram,State,10,0
+Nagaland,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Period 1,False,Nagaland,State,0,0
+Odisha,11,0,531,57,4,0,14,0,0,13,43,0,1,0,143,824,1,Period 1,False,Odisha,State,817,7
+Punjab,7,6,53,11,16,4,49,1,1,0,1,0,0,0,19,176,1,Period 1,False,Punjab,State,168,8
+Rajasthan,2,3,331,19,35,3,29,0,0,23,2,0,1,0,819,1304,1,Period 1,False,Rajasthan,State,1267,37
+Sikkim,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Period 1,False,Sikkim,State,0,1
+Tamil Nadu,42,14,51,11,17,2,28,5,0,3,3,0,0,5,14,228,1,Period 1,False,Tamil Nadu,State,195,33
+Telangana,14,201,529,95,0,0,58,0,0,0,2,0,0,0,304,1209,1,Period 1,False,Telangana,State,1203,6
+Tripura,0,2,3,0,0,0,1,0,0,0,0,0,0,0,1,7,1,Period 1,False,Tripura,State,7,0
+Uttar Pradesh,41,208,3450,419,366,192,117,3,0,35,12,1,0,0,44,4971,1,Period 1,False,Uttar Pradesh,State,4888,83
+Uttarakhand,0,3,54,17,23,0,18,0,0,0,0,0,0,0,9,124,1,Period 1,False,Uttarakhand,State,124,0
+West Bengal,8,3,45,7,15,17,81,0,0,0,0,0,0,0,379,568,1,Period 1,False,West Bengal,State,555,13
+Total State(s),620,712,12139,891,997,314,1426,52,8,146,88,17,10,5,3713,21593,1,Period 1,True,Total State(s),Aggregate,21138,455
+A&N Islands,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,3,1,Period 1,False,A & N Islands,UT,3,0
+Chandigarh,0,0,24,4,0,0,0,0,0,0,0,0,0,0,4,32,1,Period 1,False,Chandigarh,UT,32,0
+D&N Haveli,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,Period 1,False,D & N Haveli,UT,1,0
+Daman & Diu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Period 1,False,Daman & Diu,UT,0,0
+Delhi,8,2,50,10,4,7,33,3,0,10,2,0,0,0,33,162,1,Period 1,False,Delhi,UT,162,0
+Lakshadweep,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Period 1,False,Lakshadweep,UT,0,0
+Puducherry,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,5,1,Period 1,False,Puducherry,UT,5,0
+Total UT(s),8,2,74,15,5,7,34,3,0,10,2,0,0,0,43,203,1,Period 1,True,Total UT(s),Aggregate,203,0
+Total All India,628,714,12213,906,1002,321,1460,55,8,156,90,17,10,5,3756,21796,1,Period 1,True,Total All India,Aggregate,21341,455
+Andhra Pradesh,34,26,733,45,7,0,92,1,0,2,14,2,0,1,236,1207,2,Period 2,False,Andhra Pradesh,State,1193,14
+Arunachal Pradesh,0,0,2,0,0,0,0,0,0,0,0,0,0,0,5,7,2,Period 2,False,Arunachal Pradesh,State,7,0
+Assam,239,46,389,153,234,0,113,0,0,0,0,0,0,0,832,2022,2,Period 2,False,Assam,State,2006,16
+Bihar,5,8,351,2,0,0,8,0,0,0,0,0,0,0,0,374,2,Period 2,False,Bihar,State,374,0
+Chhattisgarh,0,1,23,2,25,0,21,0,0,1,0,0,0,0,61,139,2,Period 2,False,Chhattisgarh,State,134,5
+Goa,0,0,11,0,12,0,4,0,0,0,0,0,0,0,2,29,2,Period 2,False,Goa,State,29,0
+Gujarat,17,32,401,24,154,16,23,0,0,1,0,0,3,0,14,702,2,Period 2,False,Gujarat,State,685,17
+Haryana,6,9,137,21,11,2,75,0,0,2,0,0,0,0,141,418,2,Period 2,False,Haryana,State,404,14
+Himachal Pradesh,4,1,18,1,3,1,15,0,0,0,0,0,0,0,22,69,2,Period 2,False,Himachal Pradesh,State,65,4
+Jammu & Kashmir,2,0,20,7,7,3,10,3,0,0,1,0,0,0,14,73,2,Period 2,False,Jammu & Kashmir,State,67,6
+Jharkhand,16,6,783,44,16,0,16,0,0,32,0,0,0,0,0,930,2,Period 2,False,Jharkhand,State,913,17
+Karnataka,27,10,5441,97,49,1,85,3,0,5,5,1,1,0,88,5839,2,Period 2,False,Karnataka,State,5813,26
+Kerala,69,18,93,8,48,3,50,0,0,6,0,0,0,0,24,340,2,Period 2,False,Kerala,State,319,21
+Madhya Pradesh,93,10,230,19,109,2,49,1,0,4,20,0,0,1,169,740,2,Period 2,False,Madhya Pradesh,State,707,33
+Maharashtra,99,129,1998,31,64,18,724,2,2,13,6,0,3,0,369,3511,2,Period 2,False,Maharashtra,State,3458,53
+Manipur,0,0,14,3,0,0,9,0,0,0,0,0,0,0,1,29,2,Period 2,False,Manipur,State,27,2
+Meghalaya,0,0,35,0,3,0,3,0,2,0,6,0,0,0,11,74,2,Period 2,False,Meghalaya,State,60,14
+Mizoram,0,4,0,0,0,0,0,1,0,0,0,1,0,0,0,6,2,Period 2,False,Mizoram,State,6,0
+Nagaland,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,2,Period 2,False,Nagaland,State,2,0
+Odisha,7,0,506,224,0,0,37,0,0,0,0,0,0,0,69,843,2,Period 2,False,Odisha,State,843,0
+Punjab,14,7,48,15,19,4,85,0,2,2,0,0,0,0,38,239,2,Period 2,False,Punjab,State,234,5
+Rajasthan,9,11,499,31,66,14,60,0,0,17,2,0,0,0,383,1104,2,Period 2,False,Rajasthan,State,1092,12
+Sikkim,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,Period 2,False,Sikkim,State,1,0
+Tamil Nadu,39,13,55,7,17,6,36,1,0,3,1,0,4,0,20,295,2,Period 2,False,Tamil Nadu,State,202,93
+Telangana,19,3,732,51,3,2,77,0,0,0,0,0,0,0,301,1205,2,Period 2,False,Telangana,State,1188,17
+Tripura,5,0,8,0,0,0,3,0,0,0,0,0,0,0,0,20,2,Period 2,False,Tripura,State,16,4
+Uttar Pradesh,47,73,2351,199,343,191,343,9,0,75,614,0,0,0,1931,6280,2,Period 2,False,Uttar Pradesh,State,6176,104
+Uttarakhand,3,41,46,16,12,22,13,0,0,0,0,0,5,0,13,171,2,Period 2,False,Uttarakhand,State,171,0
+West Bengal,28,9,68,25,2,3,39,0,0,0,0,0,0,0,158,335,2,Period 2,False,West Bengal,State,332,3
+Total State(s),783,457,14992,1025,1205,288,1990,21,6,163,669,4,16,2,4903,27004,2,Period 2,True,Total State(s),Aggregate,26524,480
+A&N Islands,0,0,3,0,3,0,0,0,0,0,0,0,0,0,1,7,2,Period 2,False,A & N Islands,UT,7,0
+Chandigarh,0,0,19,3,0,7,0,0,0,0,0,0,0,0,1,30,2,Period 2,False,Chandigarh,UT,30,0
+D&N Haveli,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,Period 2,False,D & N Haveli,UT,0,0
+Daman & Diu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,Period 2,False,Daman & Diu,UT,0,0
+Delhi,11,4,36,11,4,1,35,0,0,35,2,0,0,0,50,189,2,Period 2,False,Delhi,UT,189,0
+Lakshadweep,0,0,1,0,0,0,2,0,0,0,0,0,0,0,1,4,2,Period 2,False,Lakshadweep,UT,4,0
+Puducherry,0,0,0,11,0,0,3,0,0,0,0,0,0,0,0,14,2,Period 2,False,Puducherry,UT,14,0
+Total UT(s),11,4,59,25,7,8,40,0,0,35,2,0,0,0,53,244,2,Period 2,True,Total UT(s),Aggregate,244,0
+Total All India,794,461,15051,1050,1212,296,2030,21,6,198,671,4,16,2,4956,27248,2,Period 2,True,Total All India,Aggregate,26768,480
+Andhra Pradesh,16,17,1211,28,4,5,84,0,0,9,4,0,2,0,418,1886,3,Period 3,False,Andhra Pradesh,State,1798,88
+Arunachal Pradesh,2,2,0,1,0,0,0,0,0,0,1,0,0,0,2,8,3,Period 3,False,Arunachal Pradesh,State,8,0
+Assam,555,263,243,518,33,14,289,3,0,0,0,0,0,0,240,2231,3,Period 3,False,Assam,State,2158,73
+Bihar,27,7,844,109,0,5,8,0,2,46,0,0,0,0,2,1050,3,Period 3,False,Bihar,State,1050,0
+Chhattisgarh,2,1,47,2,25,0,30,1,0,0,0,0,0,0,61,175,3,Period 3,False,Chhattisgarh,State,169,6
+Goa,2,1,9,0,2,0,1,0,0,0,0,0,0,0,0,15,3,Period 3,False,Goa,State,15,0
+Gujarat,5,20,363,17,308,10,32,4,0,0,0,0,0,0,24,784,3,Period 3,False,Gujarat,State,783,1
+Haryana,2,3,151,16,1,8,57,0,0,3,4,0,0,0,318,564,3,Period 3,False,Haryana,State,563,1
+Himachal Pradesh,7,3,15,7,6,1,22,0,0,0,1,0,0,0,9,76,3,Period 3,False,Himachal Pradesh,State,71,5
+Jammu & Kashmir,5,0,27,4,1,0,5,0,0,0,0,0,0,0,26,73,3,Period 3,False,Jammu & Kashmir,State,68,5
+Jharkhand,8,0,964,4,0,0,15,0,8,4,0,0,82,0,3,1095,3,Period 3,False,Jharkhand,State,1088,7
+Karnataka,12,4,11381,43,109,1,90,0,0,16,2,0,0,0,350,12020,3,Period 3,False,Karnataka,State,12008,12
+Kerala,68,25,67,6,28,6,70,0,0,2,7,0,0,0,12,307,3,Period 3,False,Kerala,State,291,16
+Madhya Pradesh,2,2,178,21,113,2,40,0,0,1,0,1,1,0,238,602,3,Period 3,False,Madhya Pradesh,State,599,3
+Maharashtra,48,45,3551,35,87,10,557,0,0,12,1,0,7,0,581,4967,3,Period 3,False,Maharashtra,State,4934,33
+Manipur,0,0,0,0,1,0,3,0,0,0,0,0,0,0,0,4,3,Period 3,False,Manipur,State,4,0
+Meghalaya,4,7,50,7,2,0,5,1,0,0,0,0,0,0,11,89,3,Period 3,False,Meghalaya,State,87,2
+Mizoram,1,2,0,0,0,5,0,0,0,0,0,0,0,0,0,8,3,Period 3,False,Mizoram,State,8,0
+Nagaland,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,2,3,Period 3,False,Nagaland,State,2,0
+Odisha,24,0,1000,279,0,0,136,0,0,0,0,0,0,0,46,1485,3,Period 3,False,Odisha,State,1485,0
+Punjab,4,8,81,23,21,5,65,1,0,3,0,0,1,0,26,243,3,Period 3,False,Punjab,State,238,5
+Rajasthan,17,45,938,59,90,6,103,0,0,12,2,0,0,0,478,1762,3,Period 3,False,Rajasthan,State,1750,12
+Sikkim,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,2,3,Period 3,False,Sikkim,State,2,0
+Tamil Nadu,39,22,73,21,80,4,65,6,0,2,3,0,0,0,17,385,3,Period 3,False,Tamil Nadu,State,332,53
+Telangana,11,4,2013,49,1,6,78,1,0,10,0,0,0,0,508,2691,3,Period 3,False,Telangana,State,2681,10
+Tripura,1,1,2,3,6,0,2,0,0,0,0,0,0,0,4,20,3,Period 3,False,Tripura,State,19,1
+Uttar Pradesh,301,81,3549,544,953,1293,430,11,0,61,18,0,0,0,3948,11416,3,Period 3,False,Uttar Pradesh,State,11189,227
+Uttarakhand,4,8,28,5,1,0,11,0,0,0,0,0,0,0,43,100,3,Period 3,False,Uttarakhand,State,100,0
+West Bengal,28,9,68,25,2,3,39,0,0,0,0,0,0,0,158,335,3,Period 3,False,West Bengal,State,332,3
+TOTAL STATE(S),1195,581,26853,1827,1874,1384,2238,28,10,181,43,1,93,0,7524,44395,3,Period 3,True,TOTAL STATE(S),Aggregate,43832,563
+A & N Islands,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,3,Period 3,False,A & N Islands,UT,2,0
+Chandigarh,4,0,7,0,0,0,7,0,0,0,0,0,0,0,5,23,3,Period 3,False,Chandigarh,UT,23,0
+D & N Haveli,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,Period 3,False,D & N Haveli,UT,0,0
+Daman & Diu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,Period 3,False,Daman & Diu,UT,3,0
+Delhi,4,0,31,15,0,1,21,0,0,0,0,0,0,0,42,115,3,Period 3,False,Delhi,UT,114,1
+Lakshadweep,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,3,Period 3,False,Lakshadweep,UT,4,0
+Puducherry,0,0,0,0,0,0,0,0,0,0,2,0,0,0,2,4,3,Period 3,False,Puducherry,UT,4,0
+TOTAL UT(S),12,0,38,15,0,1,28,0,0,0,2,0,0,0,54,151,3,Period 3,True,TOTAL UT(S),Aggregate,150,1
+TOTAL ALL INDIA,1207,581,26891,1842,1874,1385,2266,28,10,181,45,1,93,0,7578,44546,3,Period 3,True,TOTAL ALL INDIA,Aggregate,43982,564
+Andhra Pradesh,83,39,1149,56,15,2,169,2,0,42,0,0,4,0,271,1899,4,Period 4,False,Andhra Pradesh,State,1832,67
+Arunachal Pradesh,1,0,26,0,0,0,0,0,0,0,0,0,2,0,1,30,4,Period 4,False,Arunachal Pradesh,State,30,0
+Assam,654,164,242,447,85,35,483,12,0,3,0,0,0,0,1323,3530,4,Period 4,False,Assam,State,3448,82
+Bihar,84,34,1218,102,19,12,32,1,0,3,0,0,0,0,0,1512,4,Period 4,False,Bihar,State,1505,7
+Chhattisgarh,0,1,75,7,41,0,35,0,0,1,0,0,0,0,135,297,4,Period 4,False,Chhattisgarh,State,295,2
+Goa,0,0,25,0,10,0,4,0,0,0,0,0,0,0,1,40,4,Period 4,False,Goa,State,40,0
+Gujarat,6,31,875,26,203,43,37,8,2,5,4,0,0,0,34,1283,4,Period 4,False,Gujarat,State,1274,9
+Haryana,14,3,157,17,9,1,70,2,0,8,6,0,0,0,368,656,4,Period 4,False,Haryana,State,655,1
+Himachal Pradesh,2,1,19,9,15,0,34,1,0,6,1,0,1,0,6,98,4,Period 4,False,Himachal Pradesh,State,95,3
+Jharkhand,4,4,1069,14,2,0,13,7,13,0,0,0,49,0,22,1204,4,Period 4,False,Jharkhand,State,1197,7
+Karnataka,147,13,9680,74,368,0,191,1,2,17,4,0,0,0,223,10741,4,Period 4,False,Karnataka,State,10720,21
+Kerala,44,34,96,21,58,10,138,0,0,0,1,0,0,0,14,426,4,Period 4,False,Kerala,State,416,10
+Madhya Pradesh,7,6,292,13,66,2,119,0,0,7,0,0,0,0,184,699,4,Period 4,False,Madhya Pradesh,State,696,3
+Maharashtra,36,105,3413,45,76,32,612,2,0,14,0,0,0,0,1149,5496,4,Period 4,False,Maharashtra,State,5484,12
+Manipur,0,2,40,0,3,0,10,0,0,0,0,0,0,0,14,79,4,Period 4,False,Manipur,State,69,10
+Meghalaya,6,10,81,7,9,0,9,0,0,0,0,0,1,0,17,142,4,Period 4,False,Meghalaya,State,140,2
+Mizoram,0,0,3,0,2,3,1,0,0,0,0,0,0,0,0,13,4,Period 4,False,Mizoram,State,9,4
+Nagaland,0,0,5,0,1,1,0,0,0,0,0,0,0,0,1,8,4,Period 4,False,Nagaland,State,8,0
+Odisha,1,33,1380,175,0,0,239,0,0,0,0,0,0,0,103,1931,4,Period 4,False,Odisha,State,1931,0
+Punjab,4,19,164,29,19,3,58,2,0,1,3,0,0,0,67,378,4,Period 4,False,Punjab,State,369,9
+Rajasthan,22,10,641,42,73,11,67,0,0,17,0,0,0,0,463,1354,4,Period 4,False,Rajasthan,State,1346,8
+Sikkim,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,Period 4,False,Sikkim,State,0,0
+Tamil Nadu,83,57,134,112,43,7,192,16,0,0,19,0,0,0,11,782,4,Period 4,False,Tamil Nadu,State,674,108
+Telangana,96,24,4436,115,3,0,85,1,0,0,0,0,0,0,256,5024,4,Period 4,False,Telangana,State,5016,8
+Tripura,14,1,11,0,2,0,3,0,0,0,1,0,0,0,1,34,4,Period 4,False,Tripura,State,33,1
+Uttar Pradesh,78,210,4674,1055,547,87,560,35,0,76,36,0,5,0,3483,11097,4,Period 4,False,Uttar Pradesh,State,10846,251
+Uttarakhand,11,5,98,33,6,0,44,0,4,2,0,0,0,0,39,243,4,Period 4,False,Uttarakhand,State,242,1
+West Bengal,66,8,72,12,3,3,44,0,0,1,0,0,0,0,502,712,4,Period 4,False,West Bengal,State,711,1
+Total State(s),1463,814,30075,2411,1678,252,3249,90,21,203,75,0,62,0,8688,49708,4,Period 4,True,Total State(s),Aggregate,49081,627
+A & N Islands,0,0,0,1,0,0,2,0,0,0,0,0,0,0,2,5,4,Period 4,False,A & N Islands,UT,5,0
+Chandigarh,0,0,7,1,0,0,7,0,0,0,0,0,0,0,2,17,4,Period 4,False,Chandigarh,UT,17,0
+D & N Haveli and Daman & Diu,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,3,4,Period 4,False,D & N Haveli and Daman & Diu,UT,3,0
+Delhi,2,4,23,15,0,0,20,0,0,0,0,0,0,0,104,168,4,Period 4,False,Delhi,UT,168,0
+Jammu & Kashmir,3,4,33,9,28,2,12,1,0,7,0,0,0,0,14,120,4,Period 4,False,Jammu & Kashmir,UT,113,7
+Ladakh,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,4,Period 4,False,Ladakh,UT,1,0
+Lakshadweep,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,4,Period 4,False,Lakshadweep,UT,3,0
+Puducherry,0,0,4,3,0,0,0,0,0,0,0,0,0,0,3,10,4,Period 4,False,Puducherry,UT,10,0
+Total UT(s),7,8,67,29,28,2,44,2,0,7,0,0,0,0,126,327,4,Period 4,True,Total UT(s),Aggregate,320,7
+Total All India,1470,822,30142,2440,1706,254,3293,92,21,210,75,0,62,0,8814,50035,4,Period 4,True,Total All India,Aggregate,49401,634

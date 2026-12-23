@@ -1,0 +1,19 @@
+Dataset Name: Dataset CyberCrime in India
+Original File Name: Dataset_CyberCrime_Sean.csv
+Saved As: 01_Dataset/raw_dataset.csv (unmodified original copy)
+
+Tathyakosh Catalog URL: https://www.tathyakosh.in/datasets/LAW-8620
+Original Kaggle Source URL: https://www.kaggle.com/datasets/seanangelonathanael/dataset-cybercrime-in-india
+Author / Publisher on Kaggle: Sevenzee7 (Kaggle)
+Domain: Law & Justice
+License: MIT License
+Format: CSV (191 rows x 17 columns)
+
+Description:
+The CyberCrime in India dataset contains reported cybercrime counts across Indian Metropolitan Cities, States, and Union Territories categorized across 15 cybercrime motives (Personal Revenge, Anger, Fraud, Extortion, Causing Disrepute, Prank, Sexual Exploitation, Disrupt Public Service, Sale purchase illegal drugs, Developing own business, Spreading Piracy, Psycho or Pervert, Steal Information, Abetment to Suicide, Others) and a Total count.
+
+Team Members:
+- Virat Tejas Gowda (4MH24CA059)
+- Durga Prasad (4MH24CA015)
+Course: Data Science (M23BCA503) | V Semester - CSE (Artificial Intelligence)
+Institution: Maharaja Institute of Technology Mysore
